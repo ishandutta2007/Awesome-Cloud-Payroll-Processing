@@ -149,3 +149,23 @@ Below is a detailed comparison of commercial Cloud Payroll Processing platforms 
 | **[PayFit](https://payfit.com)** | **$2.1B Valuation** ($480M+ raised, European unicorn) | 🇫🇷 Automated cloud payroll and HR platform built for European SMEs (France, UK, Spain, Germany) with localized labor law & DSN/RTI engines. | Localized European tax & social filings (DSN/RTI), digital payslips, expense & leave management | **€49/month + €17/employee/month** (UK from **£39/mo + £5/employee/mo**; tiered by HR modules) | **No permanent free tier**; personalized guided product demo and custom payroll quote |
 
 | **[BrightPay Cloud](https://brightsg.com)** | **~$500M+ Est. Scale** (HgCapital backed; Bright Software Group) | ☀️ Leading UK and Irish cloud payroll software automating HMRC RTI, CIS deductions, auto-enrolment pensions, and multi-client bureau runs. | HMRC RTI & Revenue ROS, automatic pension enrolment, batch payments, employee self-service portal | **£14.50/month** (Standard UK cloud license for 1 employer up to 10 employees; Bureau plans available) | **No permanent free tier**; **60-day free trial** with full payroll functionality |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+Self-hosted, open-source payroll, HRIS, time-tracking, ACH/SEPA banking, and tax calculation repositories—**sorted by GitHub stars (descending)**:
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+- **[Odoo](https://github.com/odoo/odoo)** [![GitHub Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) — Full-featured open-source ERP and HR/Payroll suite supporting localized salary rules, payslips, and accounting ledger integration.
+- **[Dolibarr](https://github.com/Dolibarr/dolibarr)** [![GitHub Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers) — Modular open-source ERP/CRM with HR, leave management, expense reports, and payroll modules for SMBs.
+- **[Solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub Stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers) — Modern open-source time-tracking and billable hours platform for freelancers and agencies feeding into payroll runs.
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) — Modern, open-source HR and payroll software built on Frappe/ERPNext with salary structures, tax slabs, and leave encashment.
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers) — Web-based, multi-user open-source time-tracking application for calculating employee hours, overtime, and payroll exports.
+- **[Apache Fineract](https://github.com/apache/fineract)** [![GitHub Stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers) — Open-source core banking and ledger platform used to power payroll disbursement rails and financial accounts.
+- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers) — Free and open-source HRMS with payroll processing, attendance, leave management, and asset tracking.
+- **[Moov ACH](https://github.com/moov-io/ach)** [![GitHub Stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers) — Open-source Go library and HTTP server for reading, writing, and validating NACHA ACH direct-deposit files.
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers) — Comprehensive open-source HR management system with employee self-service, time-off, and payroll integrations.
+- **[PolicyEngine US](https://github.com/PolicyEngine/policyengine-us)** [![GitHub Stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-us?style=social&color=white)](https://github.com/PolicyEngine/policyengine-us/stargazers) — Open-source microsimulation and tax/benefit calculation engine for US federal and state tax rules.
+
