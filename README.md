@@ -1,27 +1,18 @@
 # Awesome-Cloud-Payroll-Processing
 
+![Awesome Cloud Payroll Processing Banner](assets/banner.svg)
+
 ## Top Cloud Payroll Processing Tools Ecosystem
 
-
-
 <p align="center">
-
-  <a href="https://github.com"><img src="https://shields.io✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
-
-  <a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-  <img src="https://shields.io" alt="Stars"/>
-
-  <img src="https://shields.io" alt="Forks"/>
-
-  <img src="https://shields.io" alt="Issues"/>
-
-  <img src="https://shields.io" alt="License"/>
-
-  <img src="https://shields.io" alt="PRs Welcome"/>
-
-  <a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Payroll-Processing?style=flat-square" alt="Stars"/>
+  <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Payroll-Processing?style=flat-square" alt="Forks"/>
+  <img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Cloud-Payroll-Processing?style=flat-square" alt="Issues"/>
+  <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Cloud-Payroll-Processing?style=flat-square" alt="License"/>
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 
@@ -168,4 +159,22 @@ Self-hosted, open-source payroll, HRIS, time-tracking, ACH/SEPA banking, and tax
 - **[Moov ACH](https://github.com/moov-io/ach)** [![GitHub Stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers) — Open-source Go library and HTTP server for reading, writing, and validating NACHA ACH direct-deposit files.
 - **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers) — Comprehensive open-source HR management system with employee self-service, time-off, and payroll integrations.
 - **[PolicyEngine US](https://github.com/PolicyEngine/policyengine-us)** [![GitHub Stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-us?style=social&color=white)](https://github.com/PolicyEngine/policyengine-us/stargazers) — Open-source microsimulation and tax/benefit calculation engine for US federal and state tax rules.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Payroll-Processing&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Payroll-Processing&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Cloud Payroll Processing**! 🙏 If you found this directory helpful, please consider:
+
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing new payroll tools or updates
+- 📢 **Sharing** it with your team and community
+- ☕ **Buying me a coffee** via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
+
 
